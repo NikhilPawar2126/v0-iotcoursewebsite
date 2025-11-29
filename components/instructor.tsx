@@ -21,7 +21,7 @@ export default function Instructor() {
             <div className="md:col-span-5 relative min-h-[400px]">
               <div className="absolute inset-0 bg-primary/20" />
               <Image
-                src="https://www.simplilearn.com/ice9/free_resources_article_thumb/iot_devices.jpg"
+                src="/images/design-mode/iot_devices.jpg"
                 alt="Instructor Nikhil Pawar"
                 fill
                 className="object-cover"
